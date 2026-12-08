@@ -6,8 +6,8 @@
 
 **Computer Science & Business Systems @ BMSITM** · **IBM CDATO Software Engineering Intern**
 
-[![Profile views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20views&color=7C3AED&style=flat)](https://github.com/YOUR_GITHUB_USERNAME)
-[![GitHub followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers&style=flat&color=2563EB)](https://github.com/YOUR_GITHUB_USERNAME?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=Ashmit09&label=Profile%20views&color=7C3AED&style=flat)](https://github.com/Ashmit09/Ashmit09/)
+[![GitHub followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers&style=flat&color=2563EB)](https://github.com/Ashmit09?tab=followers)
 
 </div>
 
