@@ -74,7 +74,7 @@ I’m a Bengaluru-based software developer focused on **C++, problem solving, an
 
 | Platform | Current milestone |
 | --- | --- |
-| LeetCode | **Knight** · **1900+ rating** · **1,000+ solved** |
+| LeetCode | **Knight** · **1900+ rating** · **1,200+ solved** |
 | Codeforces | **1050 rating** |
 | CodeChef | **2-star** |
 
