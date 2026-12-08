@@ -123,7 +123,7 @@ My goal is to grow as an open-source contributor and work toward **Google Summer
 
 <p>
   <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://raw.githubusercontent.com/Ashmit09/Ashmit09/output/snake.svg" alt="contribution snake" /></a>
-  <a href="YOUR_LINKEDIN_PROFILE_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/ashmit-sharma09/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 📫 **Email:** [ashmityo2005@gmail.com](mailto:ashmityo2005@gmail.com)
