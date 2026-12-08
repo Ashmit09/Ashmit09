@@ -122,7 +122,7 @@ My goal is to grow as an open-source contributor and work toward **Google Summer
 ## Connect
 
 <p>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://raw.githubusercontent.com/Ashmit09/Ashmit09/output/snake.svg" alt="contribution snake" /></a>
   <a href="YOUR_LINKEDIN_PROFILE_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
