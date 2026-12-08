@@ -2,7 +2,7 @@
 
 # Hey, I'm Ashmit Sharma 👋
 
-### Software developer · C++ problem solver · Backend builder
+### Software developer · C++ problem solver · AI builder
 
 **Computer Science & Business Systems @ BMSITM** · **IBM CDATO Software Engineering Intern**
 
