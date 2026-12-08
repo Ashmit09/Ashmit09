@@ -112,10 +112,10 @@ My goal is to grow as an open-source contributor and work toward **Google Summer
 
 <div align="center">
 
-[![Ashmit's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=tokyonight)](https://github.com/YOUR_GITHUB_USERNAME)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=tokyonight)](https://github.com/YOUR_GITHUB_USERNAME)
+[![Ashmit's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ashmit09&show_icons=true&hide_border=true&theme=tokyonight)](https://github.com/Ashmit09)
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=tokyonight)](https://github.com/Ashmit09)
 
-[![GitHub streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&theme=tokyonight)](https://github.com/YOUR_GITHUB_USERNAME)
+[![GitHub streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&theme=tokyonight)](https://github.com/Ashmit09)
 
 </div>
 
